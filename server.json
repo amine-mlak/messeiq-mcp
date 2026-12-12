@@ -8,7 +8,16 @@
     "url": "https://github.com/amine-mlak/messeiq-mcp",
     "source": "github"
   },
-  "version": "2.0.0",
+  "icons": [
+    {
+      "src": "https://app.messeiq.de/messeiq-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "version": "2.0.1",
   "remotes": [
     {
       "type": "streamable-http",
