@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "messeiq": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://app.messeiq.de/api/mcp"]
+    }
+  }
+}

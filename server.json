@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.messeiq/messeiq",
+  "title": "MesseIQ",
+  "description": "Exhibitor lists of German trade fairs: search by fair, country, hall and first-time exhibitors.",
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.messeiq.de/api/mcp"
+    }
+  ]
+}

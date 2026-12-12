@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "messeiq": {
+      "url": "https://app.messeiq.de/api/mcp"
+    }
+  }
+}
