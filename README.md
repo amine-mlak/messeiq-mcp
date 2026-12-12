@@ -45,7 +45,8 @@ You need a MesseIQ account. The free plan is enough: https://app.messeiq.de/auth
 assistant requests per day, at most 60 per minute.
 
 Sign-in is OAuth 2.1 with PKCE. There is no API key. The first time a client connects, a MesseIQ
-page opens in the browser; sign in and choose Allow.
+page opens in the browser; sign in and choose Allow. Clients register themselves (dynamic client
+registration), so there is no client ID to configure.
 
 | Client | How | Status |
 | --- | --- | --- |
@@ -127,9 +128,10 @@ Accept: application/json, text/event-stream
 
 ## Registry entry
 
-[server.json](server.json) is the entry for the official MCP Registry
-(registry.modelcontextprotocol.io). Publishing under the name `de.messeiq/messeiq` requires proof
-of the domain messeiq.de.
+MesseIQ is listed in the official MCP Registry (registry.modelcontextprotocol.io) as
+`de.messeiq.app/messeiq`. [server.json](server.json) is the published entry. The name is tied to
+app.messeiq.de, the host that serves the MCP server, and ownership of that host is verified by the
+registry.
 
 ## License
 
