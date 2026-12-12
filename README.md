@@ -1,5 +1,7 @@
 # MesseIQ MCP server: exhibitor lists of German trade fairs
 
+[![MesseIQ MCP connector](https://glama.ai/mcp/connectors/de.messeiq.app/messeiq/badges/score.svg)](https://glama.ai/mcp/connectors/de.messeiq.app/messeiq)
+
 MesseIQ collects the exhibitor lists of German trade fairs (Messe is German for trade fair) and
 serves them through a remote MCP server. An AI assistant or your own code can ask who exhibits at a
 fair, in which hall, from which country, who exhibits there for the first time, and which companies
